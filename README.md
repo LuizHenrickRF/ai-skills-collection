@@ -11,3 +11,7 @@ Copie a pasta engenharia-de-prompts para a pasta de skills do cliente, por exemp
 Pedido inicial — “Organize os relatórios”.
 
 O agente deve identificar as fontes disponíveis e o formato desejado, preservar os originais e apresentar uma proposta reversível. Quando faltar uma informação indispensável, deve perguntar apenas por ela. Se a entrega pedida for o prompt, deve mostrar o texto refinado.
+
+## Licença
+
+[MIT](LICENSE) · Copyright © 2026 LuizHenrickRF
